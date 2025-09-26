@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+
+body{
+    font: 18px/1.5 ariel,havitica san-;
+    margin: 0;
+    padding: 0;
+    background-color:rgb(199, 83, 41)
+}
+.container{
+    width: 100;
+    margin: 0;
+    overflow: hidden;
+
+}
+ul{
+    margin: 0;
+    padding:0;
+}
+/*header*/
+header{
+    background-color: black;
+    color:#ffff;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    min-height: 40px;
+    border-bottom: #ffff 5px solid;
+}
+header a {
+    color: #ffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 19px;
+
+}
+header li {
+
+    
+    float: left;
+    display: inline;
+    padding: 0 20px  20 px ;
+    padding: 0 20px 0 20px;
+    
+     
+}
+
+header #branding {
+    float: left;
+}
+header #branding h1{
+    margin: 0;
+}
+header nav{
+    float: right;
+    margin: 10px; 
+}
+header .highlight,header .current a{
+color: gold;
+font-weight: bold;
+}
+
+header a:hover{
+    color: red;
+    font-weight: bold; 
+}
+#showcase{
+    min-height: 600px;
+    background: url("./img/JAMES.jpg");
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    color: #ffff;
+    margin-bottom: 40px;
+
+}
+#showcase{
+margin-top: 100px;
+font-size: 20px;   
+margin-bottom: 10px;
+text-align: left;
+color: #ffff;
+font-weight: bolder; 
+}
+#showcase p{
+    font-size: 20px;
+    text-align: left;
+    color: gold;
+    font-weight: bolder;
+
+}
+#meet{
+    text-align: center;
+    color: #ffff;
+}
+button{
+height: 42px;
+background: greenyellow;
+border: 0;
+border-radius: 15px;
+padding-left: 20px;
+padding-right: 20px;
+color: whitesmoke;
+float: left;
+width: 200px;
+font-size: 25px;
+}
+button:hover{
+    background: gold;
+    font-weight: b old;
+    color: rgb(83, 19, 202);
+     
+
+}
+#boxes{
+margin-top: 40px;
+padding-left: 15px;
+
+}
+#boxes  .box{
+    float: left;
+    text-align: center;
+    width: 30%;
+    padding: 10px;
+    color: #ffff;
+
+}
+#boxes .box{
+    width: 300px;
+     
+}
+footer{
+    padding: 20px;
+    margin-top: 20px;
+    color: #ffff;
+    background: gold;
+    text-align: center;
+
+}
+.main{
+    font-size: 18px;
+
+}
+.main h1{
+    text-align: center;
+    color: #ffff;
+    float: left;
+}
+.main p{
+    color: #ffff;
+    text-align: center;
+    float: left;
+
+}
+p{
+    color: #ffff; 
+}
+@media(max-width:700){
+#showcase h1{
+    font-size: 30px;
+    line-height: 50px;
+
+}
+    #box .box{
+        font-size: 16px;
+        padding: 40px;
+        text-align: center;
+        float: center;
+    }
+    #box .box img{
+        width: 400px;
+        text-align: center;
+
+    }
+}
+h2{
+    margin: auto;
+    font-size: 36px;
+    font-weight: 600px;
+    }
